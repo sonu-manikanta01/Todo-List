@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+}
+
+body{
+    background-color: rgb(253, 253, 253);
+}
+.bg-container{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    color: #f70a0a;
+    font-size: 60px;
+    font-family:fantasy;
+    letter-spacing: 15px;
+    border: 10px solid black;
+    padding: 20px;
+}
+
